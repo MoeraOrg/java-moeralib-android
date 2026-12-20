@@ -5,7 +5,7 @@
 
     <groupId>org.moera</groupId>
     <artifactId>moeralib-android</artifactId>
-    <version>0.19.1-SNAPSHOT</version>
+    <version>0.19.2</version>
 
     <name>moeralib-android</name>
     <description>Android-specific bindings for the Moera Java library</description>
